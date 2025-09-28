@@ -9,7 +9,7 @@ classdef MigrationGfile < handle
         para;
         betap;
         pf = {};
-        show = true;
+        show = false;
     end
     methods(Access=private)
         function check_para(self)

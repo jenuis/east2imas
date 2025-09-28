@@ -47,7 +47,10 @@ def EASTokamak():
             ) #Z
 
     # Machine
-    tokamak = freegs.machine.Machine(coils, wall=wall,R0=1.85)
+    try:
+        tokamak = freegs.machine.Machine(coils, wall=wall,R0=1.85)
+    except:
+        tokamak = freegs.machine.Machine(coils, wall=wall)
 
     return tokamak
 
